@@ -25,13 +25,14 @@ The following types are available:
 .. toctree::
    :maxdepth: 1
 
+   Umfpack
+   Mumps
    BandGeneral
    BandSPD
    ProfileSPD
    SuperLU
-   Umfpack
    FullGeneral
-   SparseSYM
+
 ..
-   Mumps
+   SparseSYM
 

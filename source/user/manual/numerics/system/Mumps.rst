@@ -3,11 +3,27 @@ Mumps
 
 This command is used to construct a sparse system of equations which uses the `Mumps <http://mumps-solver.org/>`_  solver. 
 
-.. function:: system Mumps
 
-.. note:: 
+.. tabs::
+   .. tab:: Python
 
-   This system is presently limited to the parallel **OpenSeesSP** and **OpenSeesMP** applications.
+      .. py:method:: Model.system("Mumps")
+         :no-index:
+
+         Configure the system to use the Mumps solver.
+
+   .. tab:: Tcl
+
+      .. function:: system Mumps
+
+         Configure the system to use the Mumps solver.
+
+
+.. version-note::
+   :version: 0.1.35
+   :type: added
+
+   The *Mumps* system is now available in the standard non-parallel xara interpreters.
 
 Example
 -------

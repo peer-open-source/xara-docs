@@ -21,6 +21,7 @@ element flatSliderBearing $eleTag $iNode $jNode
 
 ```{eval-rst}
 .. py:method:: Model.element("FlatSliderBearing", tag, nodes, ...)
+   :no-index:
 ```
 
 <hr />

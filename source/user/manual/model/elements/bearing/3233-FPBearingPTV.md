@@ -201,8 +201,8 @@ axial pressure and temperature, $\mu(p,T,v)$, is obtained as follows.
 
 $$\mu (p,T,v) = \mu_{\mathrm{ref}}\, k_p k_t k_v \qquad (4)$$
 
-where all parameters were defined previously. More details on this
-definition of the coefficient of friction are presented in Kumar et al.
+where all parameters were defined previously. 
+More details on this definition of the coefficient of friction are presented in Kumar et al.
 (2015a, 2015b).
 
 ## Output
