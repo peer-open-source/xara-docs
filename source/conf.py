@@ -101,8 +101,6 @@ exclude_patterns = [
     "user/manual/analysis/responseSpectrumAnalysis.rst",
     "user/manual/model/damping/elementalDamping.rst",
     "user/manual/model/eleLoad.rst",
-    "user/manual/model/elements/ASDEmbeddedNodeElement.rst",
-    "user/manual/model/elements/FourNodeTetrahedron.rst",
     "user/manual/model/elements/frame/PointFrame.rst",
     "user/manual/model/elements/other/InertiaTruss.rst",
     "user/manual/model/elements/other/MEFI.rst",
@@ -194,6 +192,9 @@ else:
 if "book" in html_theme:
     html_theme_options.update({
         "use_download_button":  False,
+        "use_fullscreen_button": False,
+        "repository_url": "https://github.com/OpenSees/xara",
+        "use_repository_button": True,
         "use_edit_page_button": False,
         "article_header_start": ["toggle-primary-sidebar.html", "breadcrumbs"]
     })
