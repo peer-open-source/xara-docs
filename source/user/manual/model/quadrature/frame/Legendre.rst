@@ -18,7 +18,7 @@ The order of accuracy for Gauss-Legendre integration is :math:`2N-1`.
 
          :param |string| name: The integration type.
          :param |integer| tag: Unique object tag.
-         :param |integer| section: A previous-defined section.
+         :param |integer| section: A previously-defined section.
          :param |integer| N: Number of Integration Points along the element.
 
    .. tab:: Tcl
