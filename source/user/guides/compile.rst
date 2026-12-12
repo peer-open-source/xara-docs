@@ -17,11 +17,11 @@ Compile
 
 To compile Xara from source, follow these steps:
 
-1. Download the `source code <https://github.com/peer-open-source/xara>`__ to your computer by running:
+1. Download the `source code <https://github.com/OpenSees/xara>`__ to your computer by running:
 
    .. code-block:: bash
       
-      git clone https://github.com/peer-open-source/xara
+      git clone https://github.com/OpenSees/xara
       cd xara
 
 2. Create an `Anaconda environment <https://www.anaconda.com/>`__ and install the following packages:

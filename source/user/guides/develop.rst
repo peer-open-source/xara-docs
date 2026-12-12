@@ -16,7 +16,7 @@ The following steps only need to be performed once to set up the development env
 
    .. code-block:: shell
 
-      git clone https://github.com/peer-open-source/xara
+      git clone https://github.com/OpenSees/xara
 
 2. Install *run-time* dependencies. You can install these with ``pip`` by running:
 
